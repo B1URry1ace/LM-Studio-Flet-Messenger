@@ -1,0 +1,9 @@
+[project]
+name = "lm-studio-messenger"      # slug-имя (для APK-файла и package)
+version = "0.1.0"                 # версия приложения
+
+[tool.flet]
+org = "com.kirilapps"             # пакет: com.kirillapps.lm-studio-messenger
+product = "LM Studio Messenger"   # красивое имя на телефоне
+company = "Kiril Apps"            # можно поменять
+copyright = "© 2026 Kirill"
